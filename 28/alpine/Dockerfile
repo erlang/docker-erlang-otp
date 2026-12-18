@@ -1,4 +1,4 @@
-FROM alpine:3.24
+FROM alpine:3.25
 
 ENV OTP_VERSION="28.5.0.10" \
     REBAR3_VERSION="3.27.0"
